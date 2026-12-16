@@ -3,7 +3,7 @@
 A curated list of studies on **large language models (LLMs) for cross-domain recommendation (CDR)**, organized by **what the LLM passes from the source domain to the target domain**. It accompanies the survey:
 
 > **What Crosses the Bridge? A Survey on Large Language Models for Cross-Domain Recommendation**  
-> Meryem El Fatimi, Ibrahim Rahhal, Ouassim Karrakchou, and Mohammed Boulmalf  
+> Meryem El Fatimi, Ibrahim Rahhal, and Mohammed Boulmalf  
 > TICLab, International University of Rabat (UIR)  
 > Paper: *link will be added when the preprint is available*
 
@@ -75,7 +75,7 @@ Each table gives the study, its venue, and **what crosses to the target domain**
 | SAGERec | [Similarity-Aware Generalization Framework for Zero-Shot Cross-Domain Sequential Recommendation](https://doi.org/10.1016/j.neucom.2026.134241) | Neurocomputing | 2026 | LLM item embeddings selectively aligned to the source space |
 | BASG | [BASG: A Behavior-Augmented Semantic Generalization Framework for Zero-Shot Cross-Domain Sequential Recommendation](https://doi.org/10.3390/bdcc10100344) | Big Data and Cognitive Computing | 2026 | Item semantics mapped to source-trained behavioral properties |
 | MGRP-CDR | [Beyond pairwise user transfer: Multimodal group-level relational preference modeling for cross-domain recommendation](https://doi.org/10.1016/j.eswa.2026.133780) | Expert Systems with Applications | 2027 | Multimodal item semantics fused before relational transfer |
-| RGCD-Rep | [Bridging Short Videos and Live Streams: Reasoning-Guided Multimodal LLMs for Cross-Domain Representation Learning](https://arxiv.org/abs/2606.04448) | arXiv | 2026 | Multimodal item representation grounded in shared-user behavior |
+| RGCD-Rep | [Bridging Short Videos and Live Streams: Reasoning-Guided Multimodal LLMs for Cross-Domain Representation Learning](https://arxiv.org/abs/2606.04448v1) | arXiv | 2026 | Multimodal item representation grounded in shared-user behavior |
 | GMC | [Generative Multi-Target Cross-Domain Recommendation](https://arxiv.org/abs/2507.12871) | arXiv | 2025 | Shared semantic codes learned from item text |
 | GenCDSR | [Empowering Cross-Domain Sequential Recommendation with Hybrid Tokenization and Serial-Parallel Decoding](https://doi.org/10.1145/3773078.3831777) | RecSys | 2026 | Semantic codes with shared and domain-specific segments |
 | RecBase | [RecBase: Generative Foundation Model Pretraining for Zero-Shot Recommendation](https://doi.org/10.18653/v1/2025.emnlp-main.786) | EMNLP | 2025 | Concept codes from LLM embeddings, read by a pretrained recommender |
@@ -100,7 +100,7 @@ Each table gives the study, its venue, and **what crosses to the target domain**
 | Method | Paper | Venue | Year | What crosses to the target |
 |---|---|---|---|---|
 | Uni-CTR | [A Unified Framework for Multi-Domain CTR Prediction via Large Language Models](https://doi.org/10.1145/3698878) | ACM TOIS | 2025 | Shared LLM representation of textualized recommendation instances |
-| UFIN | [UFIN: Universal Feature Interaction Network for Multi-Domain Click-Through Rate Prediction](https://arxiv.org/abs/2311.15493) | arXiv | 2023 | Universal embeddings of textualized fields |
+| UFIN | [UFIN: Universal Feature Interaction Network for Multi-Domain Click-Through Rate Prediction](https://doi.org/10.1007/978-981-95-3830-0_1) | DASFAA | 2025 | Universal embeddings of textualized fields |
 
 ## C. Persistent Artifact Bridges
 
@@ -155,8 +155,8 @@ Each table gives the study, its venue, and **what crosses to the target domain**
 
 | Method | Paper | Venue | Year | What crosses to the target |
 |---|---|---|---|---|
-| CPRec | [Large Language Model Empowered Recommendation Meets All-domain Continual Pre-Training](https://arxiv.org/abs/2504.08949) | arXiv | 2025 | Continually pretrained LLM state used to initialize target models |
-| UPSR | [Thoroughly Modeling Multi-domain Pre-trained Recommendation as Language](https://arxiv.org/abs/2310.13540) | arXiv | 2023 | Source-trained T5 weights reused for the target |
+| CPRec | [Large Language Model Empowered Recommendation Meets All-domain Continual Pre-Training](https://doi.org/10.1109/TKDE.2026.3717059) | IEEE TKDE | 2026 | Continually pretrained LLM state used to initialize target models |
+| UPSR | [Thoroughly Modeling Multi-domain Pre-trained Recommendation as Language](https://doi.org/10.1145/3708883) | ACM TOIS | 2025 | Source-trained T5 weights reused for the target |
 
 ### D2. Merging
 
@@ -215,7 +215,7 @@ Methods whose bridge rests on a smaller pretrained language model (e.g., BERT, L
 | [A Comprehensive Survey on Cross-Domain Recommendation: Taxonomy, Progress, and Prospects](https://arxiv.org/abs/2503.14110v1) | arXiv | 2025 |
 | [A Survey on Large Language Models for Recommendation](https://doi.org/10.1007/s11280-024-01291-2) | World Wide Web Journal | 2024 |
 | [How Can Recommender Systems Benefit from Large Language Models: A Survey](https://doi.org/10.1145/3678004) | ACM TOIS | 2025 |
-| [A Survey on Generative Recommendation: Data, Model, and Tasks](https://arxiv.org/abs/2510.27157v2) | arXiv | 2025 |
+| [A Survey on Generative Recommendation: Data, Model, and Tasks](https://doi.org/10.1016/j.aiopen.2026.05.002) | AI Open | 2026 |
 | [Cold-Start Recommendation towards the Era of Large Language Models (LLMs): A Comprehensive Survey and Roadmap](https://arxiv.org/abs/2501.01945v2) | arXiv | 2025 |
 
 ## Datasets
@@ -243,7 +243,7 @@ If this list helps your work, please cite the survey (details will be updated on
 ```bibtex
 @article{elfatimi2026crosses,
   title   = {What Crosses the Bridge? A Survey on Large Language Models for Cross-Domain Recommendation},
-  author  = {El Fatimi, Meryem and Rahhal, Ibrahim and Karrakchou, Ouassim and Boulmalf, Mohammed},
+  author  = {El Fatimi, Meryem and Rahhal, Ibrahim and Boulmalf, Mohammed},
   journal = {Preprint},
   year    = {2026}
 }
@@ -253,4 +253,4 @@ If this list helps your work, please cite the survey (details will be updated on
 
 Missing a paper or spotted an error? Open an issue or a pull request with the title, venue, link, and, if you can, what crosses to the target domain. We update the list as new work appears.
 
-*Last updated: November 2026.*
+*Last updated: December 2026.*
